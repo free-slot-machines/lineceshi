@@ -2,30 +2,14 @@
 <html lang="zh">
 <head>
   <meta charset="UTF-8">
-  <title>LINE 随机跳转</title>
+  <title>LINE 跳转</title>
   <script>
-    // 配置 LINE 链接及权重（可自行修改）
-    const links = [
-      { url: 'https://line.me/ti/p/j7kaQQuy56', weight: 100 },
-    ];
-
-    function getRandomLink() {
-      const totalWeight = links.reduce((sum, link) => sum + link.weight, 0);
-      const random = Math.random() * totalWeight;
-      let cumulative = 0;
-      for (let link of links) {
-        cumulative += link.weight;
-        if (random < cumulative) {
-          return link.url;
-        }
-      }
-      return links[0].url; // 兜底
-    }
+    // 这里填你的 LINE 链接
+    const lineUrl = "https://line.me/ti/p/s7LGB6d4_e";
 
     // 页面加载完立即跳转
     window.onload = function() {
-      const target = getRandomLink();
-      window.location.href = target;
+      window.location.href = lineUrl;
     }
   </script>
 </head>
